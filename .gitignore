@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-electron/
+release/
+work/
+*.log
+.env
+.env.*
+!.env.example
+.vscode/mcp.json
+.mcp.json
+.codex/
+*.laymori
+/settings.json
+/recovery.json

@@ -1,0 +1,39 @@
+{
+  "name": "laymori",
+  "productName": "Laymori",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local design canvas for people and AI",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && node scripts/build.mjs && vite build",
+    "start": "electron .",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "node tests/electron.mjs",
+    "test:marquee": "node tests/marquee.mjs",
+    "test:clipboard": "node tests/clipboard.mjs",
+    "test:export": "node tests/export.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "test:annotations": "node tests/annotations.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "lucide-react": "^0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "latest",
+    "electron": "45.6.1",
+    "esbuild": "latest",
+    "playwright": "1.65.2",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vite": "8.4.1"
+  }
+}
